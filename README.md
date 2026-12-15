@@ -59,4 +59,4 @@ SubscriberApp / PublisherApp          Swing clients
 
 ## Licence
 
-© Kareem Zakaria, All Rights Reserved (see [LICENSE](LICENSE)).
+© Kareem Pascal, All Rights Reserved (see [LICENSE](LICENSE)).
