@@ -1,4 +1,4 @@
-# Topic-based publish/subscribe over Java RMI
+# PulseCast: Fault-Tolerant Publish/Subscribe over Java RMI
 
 A distributed notification system: a broker exposes a remote interface
 through the RMI registry, subscribers register a **callback stub** for the
